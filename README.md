@@ -19,4 +19,3 @@ We develop accessible, trilingual (**Amharic, Arabic, English**) digital platfor
 ### 🤝 Connect With Us
 - 📢 **Telegram Channel:** [@UmmahTechEthiopia](https://t.me)
 - 💬 **Community Group:** [@UmmahTech_Community](https://t.me)
-- 📩 **Lead Developer Contact:** [@Abdu_1_dev](https://t.me)
